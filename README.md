@@ -2,8 +2,6 @@
 
 An end-to-end data analysis project in Microsoft Excel that explores 97,498 IT support tickets (2016–2020) handled by 50 IT agents. It looks at where demand comes from, how fast tickets are resolved, how satisfied employees are, and which agents and categories need support.
 
-![Excel dashboard](images/dashboard.png)
-
 ## Project Goals
 
 - Evaluate individual IT agent performance
@@ -64,7 +62,6 @@ The dashboard shows total tickets, average resolution time, average satisfaction
 
 ## Repository Structure
 
-> Adjust the names below to match your repository.
 
 ```
 ├── README.md
@@ -94,4 +91,4 @@ The dashboard shows total tickets, average resolution time, average satisfaction
 
 **Sneha Rathod**
 
-[LinkedIn profile link]
+www.linkedin.com/in/sneharathod1
