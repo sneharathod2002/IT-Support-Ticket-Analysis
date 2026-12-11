@@ -62,7 +62,6 @@ The dashboard shows total tickets, average resolution time, average satisfaction
 
 ## Repository Structure
 
-> Adjust the names below to match your repository.
 
 ```
 ├── README.md
